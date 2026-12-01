@@ -1,9 +1,10 @@
 module Day1
 
+   open System.Linq
    open AdventOfCode
    open System
 
-   let sampleInput = [ 
+   let sampleInput = [
          "57"
          "57"
          "55"
@@ -33,11 +34,38 @@ module Day1
    let run =
       printfn "Day 1"
 
-      printfn "Part 1: sample "
       sampleInput
-      |> printfn "%A"
+      |> List.map (fun s -> s |> int)
+      |> List.countBy id
+      |> List.sortBy fst
+      |> List.sortByDescending snd
+      |> List.map fst
+      |> fun l -> l[0] * l[1] * l[2]
+      |> fun x -> printfn $"Part 1 sample: {x}"
 
-      printfn "Part 1: actual "
       input
-      |> List.length
-      |> printfn "%A"
+      |> List.map (fun s -> s |> int)
+      |> List.countBy id
+      |> List.sortBy fst
+      |> List.sortByDescending snd
+      |> List.map fst
+      |> fun l -> l[0] * l[1] * l[2]
+      |> fun x -> printfn $"Part 1 actual: {x}"
+
+      sampleInput
+      |> List.map (fun s -> s |> int)
+      |> List.countBy id
+      |> List.sortByDescending fst
+      |> List.sortBy snd
+      |> List.map fst
+      |> fun l -> l[0] * l[1] * l[2]
+      |> fun x -> printfn $"Part 2 sample: {x}"
+
+      input
+      |> List.map (fun s -> s |> int)
+      |> List.countBy id
+      |> List.sortByDescending fst
+      |> List.sortBy snd
+      |> List.map fst
+      |> fun l -> l[0] * l[1] * l[2]
+      |> fun x -> printfn $"Part 2 actual: {x}"
