@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build AoC 2026",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/AoC_2026/AoC_2026.fsproj"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}

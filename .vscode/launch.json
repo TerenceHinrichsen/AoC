@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AoC 2026",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build AoC 2026",
+      "program": "${workspaceFolder}/AoC_2026/bin/Debug/net10.0/AoC_2026.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/AoC_2026/bin/Debug/net10.0",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}
